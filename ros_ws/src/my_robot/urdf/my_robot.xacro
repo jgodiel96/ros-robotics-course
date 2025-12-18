@@ -1,0 +1,20 @@
+<?xml version='1.0'?>
+
+<robot name="myrobot"
+xmlns:xacro="http://wwww.ros.org/wiki/xacro">
+
+  <link name="robot_footprint"></link>
+
+  <joint name="robot_footprint_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="robot_footprint"/>
+    <child link="chassis" />
+  </joint>
+  
+  <link name='chassis'>
+    <pose>0 0 0.1 0 0 0</pose>
+    
+    <collision name='collision'>
+    <origin xyz="0 0 0" rpy=" 0 0 0"/>
+      <geometry>
+        <box size

@@ -1,0 +1,74 @@
+# ROS workspace
+ros_ws/build/
+ros_ws/devel/
+ros_ws/install/
+ros_ws/logs/
+ros_ws/.catkin_workspace
+
+# Catkin generated files
+**/CMakeFiles/
+**/cmake_install.cmake
+**/CMakeCache.txt
+**/Makefile
+**/catkin_generated/
+**/.catkin
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+
+# Compiled files
+*.o
+*.a
+*.deb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Logs
+*.log
+log/
+
+# Bag files (ROS recordings - usually large)
+*.bag
+
+# Build artifacts
+build/
+devel/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large media files (keep in separate storage)
+*.mp4
+*.avi
+*.mov
+*.mp3
+*.wav
+
+# Backup files
+*.bak
+*.backup
+
+# Environment
+.env
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
